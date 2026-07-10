@@ -1,6 +1,9 @@
 import pluginJs from '@eslint/js'
 import globals from 'globals'
 import tseslint from 'typescript-eslint'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 /** @type {import('eslint').Linter.Config[]} */
 export default [
@@ -15,4 +18,4 @@ export default [
       '@typescript-eslint/no-explicit-any': 'warn'
     }
   }
-]
+];
